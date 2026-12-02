@@ -37,7 +37,7 @@ jobs:
           context: .
           file: backend/Dockerfile
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/task-management-backend:latest
+          tags: ghcr.io/${{ env.IMAGE_OWNER }}/task-management-backend:latest
 
       - name: Build and push frontend
         uses: docker/build-push-action@v6
@@ -45,4 +45,4 @@ jobs:
           context: .
           file: frontend/Dockerfile
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/task-management-frontend:latest
+          tags: ghcr.io/${{ env.IMAGE_OWNER }}/task-management-frontend:latest

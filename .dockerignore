@@ -1,0 +1,17 @@
+
+node_modules
+**/node_modules
+
+.git
+.github
+
+.env
+.env.*
+**/.env
+**/.env.*
+
+npm-debug.log
+coverage
+**/coverage
+
+**/dist
